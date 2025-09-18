@@ -1,6 +1,6 @@
 TASKMANAGER PRO - PROFESSIONAL TO-DO APPLICATION EXPLANATION
 
-=== OVERVIEW ===
+=== OVERVIEW ===+
 A professional-grade task management application with smooth design, advanced features, and enterprise-level functionality.
 
 === HTML STRUCTURE (index.html) ===
