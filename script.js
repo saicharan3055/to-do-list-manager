@@ -50,7 +50,7 @@ function toggleTask(id) {
 }
 
 function deleteTask(id) {
-    if (confirm('Are you sure you want to delete this task?')) {
+    if (confirm('Are you not intrested in this task?')) {
         tasks = tasks.filter(t => t.id != id);
         saveTasks();
         render();
